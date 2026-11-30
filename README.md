@@ -1,9 +1,6 @@
-<!-- HEADER -->
 <h1 align="center">Hi 👋, I'm Mohab Alaa</h1>
 
-<h3 align="center">
-  Data Analyst | Business Information Systems Student
-</h3>
+<h3 align="center">Data Analyst | Business Information Systems Student</h3>
 
 <p align="center">
   Turning Data into Insights and Supporting Better Business Decisions.
@@ -14,10 +11,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/MohabAlaa17">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github" />
   </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
+  <a href="https://www.linkedin.com/in/mohab-alaa-814169327/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin" />
   </a>
 </p>
@@ -70,22 +67,25 @@ I enjoy working with data, discovering patterns, building dashboards, and transf
 
 ## 🚀 Featured Projects
 
-### 🌍 1. Global GHG Emissions Analysis
+### 🌍 1. Global GHG Emissions Analysis – DEPI
 
-A comprehensive data analysis project exploring global greenhouse gas emissions and environmental trends.
+A data analysis project developed as part of the Digital Egypt Pioneers Initiative (DEPI).
 
-- Analyzed emissions across countries, gases, and economic sectors.
-- Explored relationships between emissions and environmental indicators.
+- Analyzed global greenhouse gas emissions across countries, gases, and economic sectors.
+- Explored environmental trends and emission patterns.
 - Performed data cleaning, transformation, and analysis.
 - Built visualizations and interactive dashboards.
+- Recognized among the Top 5 Mega Projects in the DEPI Data Analysis Track.
 
 **Tools:** Excel, SQL, Python, Power BI, Tableau.
 
+**Data Source:** Our World in Data.
+
 ---
 
-### 🏭 2. Inbound Logistics Analysis – Hero
+### 🏭 2. Inbound Logistics Analysis – Hero Middle East & Africa
 
-An interactive Power BI dashboard designed to analyze inbound warehouse operations at Hero Middle East & Africa.
+An interactive Power BI dashboard designed to analyze inbound warehouse operations.
 
 - Analyzed 418 Purchase Orders and 103M received units.
 - Monitored pallet receipts and truck volumes.
@@ -97,7 +97,7 @@ An interactive Power BI dashboard designed to analyze inbound warehouse operatio
 
 ---
 
-### 📦 3. Batch Tracking Dashboard – Hero
+### 📦 3. Batch Tracking Dashboard – Hero Middle East & Africa
 
 An Excel-based tracking solution developed to monitor batch movements and warehouse operations.
 
@@ -152,12 +152,8 @@ A business intelligence project focused on analyzing insurance data and identify
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=default&hide_border=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=default&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=default&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=MohabAlaa17&show_icons=true&theme=default&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohabAlaa17&layout=compact&theme=default&hide_border=true" />
 </p>
 
 ---
@@ -165,14 +161,14 @@ A business intelligence project focused on analyzing insurance data and identify
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
+  <a href="https://www.linkedin.com/in/mohab-alaa-814169327/">
     <img src="https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/MohabAlaa17">
     <img src="https://img.shields.io/badge/GitHub-My_Repositories-181717?style=for-the-badge&logo=github" />
   </a>
 </p>
 
 <p align="center">
-  <i>"Turning data into insights, and insights into impact."</i>
+  <i>Turning data into insights, and insights into impact.</i>
 </p>
